@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Netflix-like Dark Theme Colors -->
+    <color name="netflix_black">#141414</color>
+    <color name="netflix_dark_gray">#1F1F1F</color>
+    <color name="netflix_red">#E50914</color>
+    <color name="netflix_light_gray">#808080</color>
+    <color name="netflix_lighter_gray">#B3B3B3</color>
+    <color name="netflix_card_bg">#2F2F2F</color>
+    <color name="netflix_yellow">#FFD700</color>
+
+    <!-- System Colors -->
+    <color name="colorPrimary">@color/netflix_red</color>
+    <color name="colorPrimaryDark">@color/netflix_black</color>
+    <color name="colorAccent">@color/netflix_red</color>
+    <color name="background">#141414</color>
+    <color name="surface">#1F1F1F</color>
+    <color name="onBackground">@color/white</color>
+    <color name="onSurface">@color/white</color>
+</resources>
+
